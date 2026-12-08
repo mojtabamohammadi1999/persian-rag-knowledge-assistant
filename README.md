@@ -8,6 +8,11 @@ A local LLM answers **only** from retrieved passages and cites its sources.
 **Try it:** click the Colab badge, select a T4 GPU, and run the three cells. The first run takes about
 15 minutes (a ~15 GB model download). The last cell prints a public Gradio link and keeps running while the demo is alive;
 stop the cell to shut the demo down.
+## Demo
+
+
+https://github.com/user-attachments/assets/3efc3fd4-ff7e-4909-9675-df646c5bb167
+
 
 ## What it does
 
